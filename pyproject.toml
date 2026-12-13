@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spend-guard"
+version = "0.1.0"
+description = "Move ad budget toward what brings customers, in steps that do not reset ad learning"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Ryan Shankar"}]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+spend-guard = "spendguard.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["spendguard*"]
